@@ -47,11 +47,10 @@ A complete PDF with explanations for every screenshot.
 - Commands for Amazon Linux 2023  
 
 ---
-
-## 🔗 YouTube Videos
-- **EBS Multi-Attach Tutorial:** [<your link>  ](https://youtu.be/Ab7zl1QtMDU?si=57OIKSX3cWK4fixf)
-- **Amazon EFS Tutorial:** [<your link>](https://youtu.be/RX9eEJCYu48?si=CYcleJUXAxDH7tYf)
-
-
+📺 **EBS Multi-Attach Tutorial:**  
+https://youtu.be/Ab7zl1QtMDU?si=57OIKSX3cWK4fixf
+---
+📺 **Amazon EFS Tutorial:**  
+https://youtu.be/RX9eEJCYu48?si=CYcleJUXAxDH7tYf
 
 
